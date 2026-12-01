@@ -254,7 +254,7 @@ def talker(p):
     # loop frequency
     rate = ros.Rate(1 / conf.robot_params[p.robot_name]['dt'])
 
-    # p.q_des_q0 = conf.robot_params[p.robot_name]['q_0']
+    p.q_des_q0 = conf.robot_params[p.robot_name]['q_0']
     # p.q_des = np.copy(p.q_des_q0)
 
     # homing procedure
